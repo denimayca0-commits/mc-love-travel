@@ -50,7 +50,7 @@ QUÉ LLEVAR:
 AVISO DE SALUD: No recomendado para personas con problemas del corazón, presión arterial o deficiencia respiratoria.
 
 POLÍTICA DE RESERVAS:
-- La reserva se confirma con un anticipo del 50%; el resto se paga el día del tour
+- La reserva se confirma con un anticipo del 30%; el resto se paga el día del tour
 - El anticipo no es reembolsable, pero se puede cambiar la reserva a otra fecha disponible sin costo avisando por WhatsApp con anticipación
 - Si el tour se reprograma por clima extremo o cierre del parque, el cliente elige otra fecha sin ningún cargo
 
